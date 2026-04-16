@@ -1,5 +1,8 @@
-<img href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZmA6h9g_CfqpM9p1nktGoDkgcjSYaR2xGA&s">
- <h1 align="center">✨ Hi 👋, I'm Ramisa Maliyat ✨</h1>
+<p align="center">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9ZmA6h9g_CfqpM9p1nktGoDkgcjSYaR2xGA&s" width="150" style="border-radius: 50%;" />
+</p>
+
+<h1 align="center">✨ Hi 👋, I'm Ramisa Maliyat ✨</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=F78DB4&size=24&center=true&vCenter=true&width=600&lines=Frontend+Developer+💻;Creative+UI+Designer+🎨;React+%7C+Tailwind+Lover+💖;Always+Learning+New+Things+🌱" />
@@ -38,6 +41,40 @@
 
 ---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ramissamaliyat-stack&show_icons=true&theme=radical&border_radius=15" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramissamaliyat-stack&theme=radical&border_radius=15" height="150"/>
+</p>
+
+---
+
+### 🧠 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramissamaliyat-stack&layout=compact&theme=radical&border_radius=15"/>
+</p>
+
+---
+
+### 🌸 Fun Touch
+
+<p align="center">
+  <img src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif" width="200"/>
+</p>
+
+---
+
+### 💖 Quote I Believe In
+
+<p align="center">
+  <i>"Code is like art — clean, creative, and meaningful."</i>
+</p>
+
+---
+
+⭐ From [Ramisa Maliyat](https://github.com/ramissamaliyat-stack)
 ### 📊 GitHub Stats
 
 <p align="center">
